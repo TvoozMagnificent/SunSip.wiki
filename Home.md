@@ -8,4 +8,4 @@ This is intended to be a guide to SunSip.
 
 [Want the tutorial?](https://github.com/TvoozMagnificent/SunSip/wiki/Tutorial)
 
-[Want a cheat sheet?](https://github.com/TvoozMagnificent/SunSip/wiki/Tutorial
+[Want a cheat sheet?](https://github.com/TvoozMagnificent/SunSip/wiki/Cheat-Sheet)
