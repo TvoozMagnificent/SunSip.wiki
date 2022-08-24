@@ -6,6 +6,6 @@ This is intended to be a guide to SunSip.
 
 [Want an example?](https://github.com/TvoozMagnificent/SunSip/blob/main/factorial.snsp)
 
-[Want the tutorial?]
+[Want the tutorial?](https://github.com/TvoozMagnificent/SunSip/wiki/Tutorial)
 
-[Want a cheat sheet?]
+[Want a cheat sheet?](https://github.com/TvoozMagnificent/SunSip/wiki/Tutorial
