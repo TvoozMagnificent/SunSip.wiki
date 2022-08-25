@@ -68,6 +68,7 @@ float               "-03"  =>  -3.0
 character          # return ascii character for the given code
 ordinal            # return code for the given ascii character
 
-sine, cosine, tangent, arcsine, arccosine, arctangent, factorial, log, phi, pi, e, union, intersection, difference
+sine, cosine, tangent, arcsine, arccosine, arctangent, 
+factorial, log, phi, pi, e, union, intersection, difference
                    # self explanatory; log takes value and base
 ```
