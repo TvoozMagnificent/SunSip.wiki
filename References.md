@@ -21,7 +21,17 @@ For strings, refer to the section on [String Representation](https://github.com/
 ||str|`len(...)`|`len(...)`|`list(...)`|`list(...)`|`...!=''`|`...[0]`|`list(...)`|
 ||arr|`len(...)`|`len(...)`|o/v|o/v|`...!=[]`|`'['`|o/v|
 ||set|`len(...)`|`len(...)`|`sorted(list(...))`|o/v|`...!=[]`|`'{'`|`shuffle(...)`|
-||bol|
+||bol|`0,1`|`0,1`|`[]`|`[]`|o/v|`y,n`|`[]`|
+||
+||
+
+# Comparison
+
+| | | | | | | | |
+|-|-|-|-|-|-|-|-|
+||
+||int|flt|str|arr|set|bol|
+||o/v|o/v|
 ||
 ||
 
