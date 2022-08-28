@@ -4,7 +4,7 @@ This is intended to be a guide to SunSip.
 
 [Want the source code?](https://github.com/TvoozMagnificent/SunSip/blob/main/__main__.py)
 
-[Want an example?](https://github.com/TvoozMagnificent/SunSip/blob/main/factorial.snsp)
+[Want an example?](https://github.com/TvoozMagnificent/SunSip/blob/main/factorial.txt)
 
 [Want the references?](https://github.com/TvoozMagnificent/SunSip/wiki/References)
 
