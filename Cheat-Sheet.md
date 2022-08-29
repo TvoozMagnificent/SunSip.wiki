@@ -7,6 +7,7 @@
 |Any unrecognized line|Comment with warning|
 |**Setting Variables**|
 |`set [varname=last] to [varvalue=last]`|Set Var|
+|`defined [varname=last]`|Is Var defined?|
 |**Available Values**|
 |`^-?[0-9]+$`|Int Val|
 |`^-?[0-9]*\.[0-9]*$`|Float Val|
@@ -25,12 +26,13 @@
 |`skip [varname=last]`|Skip lines|
 |`back [varname=last]`|Go back lines|
 |`goto [varname=last]`|Go to line (1-index)|
+|`recurse`|Recurse*|
 |`exit`|Exit. What did you expect?|
 |**Calculations**|
 |`calc function arguments (usually default to last)`|Calculate and store result to variable `last`|
 |Check out the References|
 
-
+*: In the new program, the variable `last` in the sub program will be set to the variable `last` in the main program, and then after the recursion the variable `last` in the main program will be set to the variable `last` in the sub program.
 
 
 
